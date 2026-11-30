@@ -1,0 +1,58 @@
+total 24894
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Nov 30 22:03 ./
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Sep 18  2024 ../
+-rw-r--r-- 1 Pradeep Chaudhary 197121    16854 Nov 30 22:03 .bash_history
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Sep 19 22:19 .copilot/
+-rw-r--r-- 1 Pradeep Chaudhary 197121       62 Nov 29 20:14 .gitconfig
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Sep  9 20:05 .local/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Dec 15  2024 .ms-ad/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Sep  9 19:53 .vscode/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Sep  9 19:53 .vscode-shared/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Sep 18  2024 AppData/
+lrwxrwxrwx 1 Pradeep Chaudhary 197121       42 Sep 18  2024 Application Data -> /c/Users/Pradeep Chaudhary/AppData/Roaming/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Sep 18  2024 Contacts/
+lrwxrwxrwx 1 Pradeep Chaudhary 197121       70 Sep 18  2024 Cookies -> /c/Users/Pradeep Chaudhary/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Nov 29 23:58 Desktop/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Nov 30 22:04 DeveloperPortfolio/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Sep 23 20:51 Documents/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Nov 30 09:04 Downloads/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Sep 18  2024 Favorites/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Sep 18  2024 Links/
+lrwxrwxrwx 1 Pradeep Chaudhary 197121       40 Sep 18  2024 Local Settings -> /c/Users/Pradeep Chaudhary/AppData/Local/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Sep 18  2024 Music/
+lrwxrwxrwx 1 Pradeep Chaudhary 197121       36 Sep 18  2024 My Documents -> /c/Users/Pradeep Chaudhary/Documents/
+-rw-r--r-- 1 Pradeep Chaudhary 197121 17825792 Nov 24 19:51 NTUSER.DAT
+-rw-r--r-- 1 Pradeep Chaudhary 197121    65536 Sep 18  2024 NTUSER.DAT{41be5f80-5c4e-11ee-ab28-8c47be171a1b}.TM.blf
+-rw-r--r-- 1 Pradeep Chaudhary 197121   524288 Sep 18  2024 NTUSER.DAT{41be5f80-5c4e-11ee-ab28-8c47be171a1b}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 Pradeep Chaudhary 197121   524288 Sep 18  2024 NTUSER.DAT{41be5f80-5c4e-11ee-ab28-8c47be171a1b}.TMContainer00000000000000000002.regtrans-ms
+lrwxrwxrwx 1 Pradeep Chaudhary 197121       78 Sep 18  2024 NetHood -> /c/Users/Pradeep Chaudhary/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Nov 30 14:32 OneDrive/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Oct 20  2024 Pictures/
+lrwxrwxrwx 1 Pradeep Chaudhary 197121       78 Sep 18  2024 PrintHood -> /c/Users/Pradeep Chaudhary/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+lrwxrwxrwx 1 Pradeep Chaudhary 197121       67 Sep 18  2024 Recent -> /c/Users/Pradeep Chaudhary/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Sep 18  2024 Saved Games/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Sep 18  2024 Searches/
+lrwxrwxrwx 1 Pradeep Chaudhary 197121       67 Sep 18  2024 SendTo -> /c/Users/Pradeep Chaudhary/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 Pradeep Chaudhary 197121       71 Sep 18  2024 Start Menu -> /c/Users/Pradeep Chaudhary/AppData/Roaming/Microsoft/Windows/Start Menu/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Nov 29 20:27 Stuff/
+lrwxrwxrwx 1 Pradeep Chaudhary 197121       70 Sep 18  2024 Templates -> /c/Users/Pradeep Chaudhary/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Nov 30  2024 Videos/
+drwxr-xr-x 1 Pradeep Chaudhary 197121        0 Nov 30 08:29 developer-portfolio/
+-rw-r--r-- 1 Pradeep Chaudhary 197121        0 Sep 23 13:59 kk.html
+-rw-r--r-- 1 Pradeep Chaudhary 197121  2097152 Sep 18  2024 ntuser.dat.LOG1
+-rw-r--r-- 1 Pradeep Chaudhary 197121  4386816 Sep 18  2024 ntuser.dat.LOG2
+-rw-r--r-- 1 Pradeep Chaudhary 197121       20 Sep 18  2024 ntuser.ini
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      610       1     610      36844  ?         197609 22:03:57 /usr/bin/mintty
+      779     611     778      35672  pty0      197609 22:09:17 /usr/bin/head
+      778     611     778       4440  pty0      197609 22:09:17 /usr/bin/ps
+      611     610     611       8444  pty0      197609 22:03:57 /usr/bin/bash
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  456G  121G  335G  27% /
+bash: free: command not found
+
+TotalMB FreeMB
+------- ------
+  16069   3475
+
+
