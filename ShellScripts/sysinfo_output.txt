@@ -1,0 +1,11 @@
+==========================================
+Name: Pradeep Chaudhary | Roll No: 2601010111 | Date: Mon Nov 30 22:10:05 IST 2026
+==========================================
+CPU Model: 13th Gen Intel(R) Core(TM) i5-1335U | Cores: 12
+Memory Total: 15.69 GB | Memory Used: 12.31 GB
+Top 3 Processes by CPU Usage:
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      842     832     832      26168  pty0      197609 22:10:06 /usr/bin/bash
+      841     832     832      24324  pty0      197609 22:10:06 /usr/bin/ps
+==========================================
+Report generated successfully.
